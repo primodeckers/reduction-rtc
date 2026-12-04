@@ -1,0 +1,48 @@
+ENTREGA DO TRABALHO | Avaliação de Políticas Públicas com Dados
+PROGRESA: a oferta do programa mudou a série escolar?
+
+Integrantes:
+- Alexandre Ferreira Ponte
+- Elisangela Andrade Rocha Osorio
+- Rene Estevam Deckers
+
+Repositório: https://github.com/primodeckers/reduction-rtc
+Notebook: https://github.com/primodeckers/reduction-rtc/blob/main/reduction-rtc.ipynb
+
+COMO CONSULTAR
+Abra o link público do notebook no navegador. As tabelas e interpretações
+já estão salvas. Para consultar o trabalho, não é necessário entrar no
+GitHub, solicitar acesso nem instalar Python.
+
+O QUE O NOTEBOOK RESPONDE
+1. Efeito sobre a série escolar (grc). Entre as 27.432 crianças elegíveis
+   com série observada em 1998, a diferença entre oferta e controle foi de
+   +0,011 série. O intervalo de 95%, calculado por vilarejo, vai de −0,117
+   a +0,138. Ele inclui zero: não há evidência suficiente de mudança de
+   série naquele ano.
+2. Balanceamento. A tabela compara os grupos antes do programa, entre as
+   32.696 crianças elegíveis com série conhecida em 1997. A maior diferença
+   nas características medidas foi de 0,029 desvio-padrão, na escolaridade
+   do chefe do domicílio.
+3. Poder estatístico. Para detectar um efeito de 0,10 desvio-padrão com
+   poder de 90%, estimamos 2.103 crianças por grupo (4.206 no total) sob
+   sorteio individual. Sob sorteio por vilarejo, o total aproximado é de
+   20.975 crianças, sem margem para perdas.
+
+COMO REPRODUZIR
+1. No GitHub, use “Code” > “Download ZIP” e extraia a pasta, ou clone:
+   git clone https://github.com/primodeckers/reduction-rtc.git
+2. Abra a pasta que contém requirements.txt no Cursor ou VS Code.
+   Mantenha progresa_completo.csv e analise_progresa.py junto do notebook.
+3. No terminal dessa pasta, crie o ambiente com Python 3.14 e instale as
+   dependências. Não é necessário ativar o ambiente:
+   macOS/Linux:  python3 -m venv .venv
+                 .venv/bin/python -m pip install -r requirements.txt
+   Windows:      py -3.14 -m venv .venv
+                 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+4. Abra reduction-rtc.ipynb, selecione o kernel Python da pasta .venv
+   e escolha “Executar Tudo”. As tabelas aparecem abaixo das células.
+
+O README.md reúne as instruções de testes e as soluções para erros de
+instalação. O relatório ilustrado (efeito-progresa-grc.md) é um material
+local complementar: não está no GitHub e não é necessário para a avaliação.

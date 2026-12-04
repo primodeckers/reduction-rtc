@@ -2,6 +2,12 @@
 
 Este projeto usa os dados do PROGRESA no México para responder a três perguntas: qual foi o efeito da **oferta do programa** sobre a série escolar (`grc`) em 1998, se os grupos eram comparáveis em 1997 e quantas crianças seriam necessárias para detectar um efeito de 0,10 desvio-padrão com 90% de poder.
 
+## Integrantes
+
+- Alexandre Ferreira Ponte
+- Elisangela Andrade Rocha Osorio
+- Rene Estevam Deckers
+
 **Por onde começar:** para reproduzir os cálculos, abra o [notebook do exercício](reduction-rtc.ipynb). Para apenas ler a análise, abra `efeito-progresa-grc.md` na prévia do Markdown, se o relatório estiver disponível na sua cópia. A leitura não exige instalar Python.
 
 ## 1. Preparar o ambiente
