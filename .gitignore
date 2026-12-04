@@ -1,0 +1,13 @@
+# ambiente virtual
+.venv/
+
+# caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# resolução local: não versionar
+efeito-progresa-grc.md
+/assets/progresa-grc/
+# Configuração da prévia que carrega a folha de estilo local do relatório.
+/.vscode/settings.json
